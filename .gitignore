@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+
+# Variáveis de ambiente e segredos
+.env
+*.json
+!requirements.txt
+
+# Credenciais do Google Cloud (chaves de service account costumam ser .json)
+*-key.json
+credentials/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
